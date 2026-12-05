@@ -33,3 +33,4 @@ If you installed an earlier development build named `NemesisPhoneBridge`, disabl
 - **Optional** — **Dark Future** and **Stay Dead (NightCityNemesis)** enable their respective integrations. Both are optional.
 - **Weather controls** — Require **Codeware**.
 - **Server launcher** — Uses Python 3.9+ when available and falls back to Windows PowerShell.
+Recommended on a tablet for the best experience. On iPhone, portrait orientation is recommended. Some labels and wanted stars may appear truncated on smaller screens. Mobile layout improvements are planned.
