@@ -34,3 +34,6 @@ If you installed an earlier development build named `NemesisPhoneBridge`, disabl
 - **Weather controls** — Require **Codeware**.
 - **Server launcher** — Uses Python 3.9+ when available and falls back to Windows PowerShell.
 - A Tablet is reccomended. iPhone layouts currently have display issues in both portrait and landscape mode.
+- Full disclosure, I designed and tested NetWatch Link, and the code was generated using OpenAI’s Codex. Sure, some chooms will shit on it for being coded by AI, but it works, and I’ve had loads of fun using it. My actual tablet tells me my neural link got severed when I die. That’s worth a little roasting lol.
+
+Give it a try. If something breaks, send a bug report. Roasting is optional. Screenshots help more
